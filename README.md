@@ -1,8 +1,8 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
-    <img width="840" src="./assets/hero-dark.svg" alt="Gabriel Sampaio — Desenvolvedor de Software" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-stage-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-stage-light.svg" />
+    <img width="880" src="./assets/hero-stage-dark.svg" alt="Gabriel Sampaio — Topologia viva de sistemas, Squad Chat, Vale dos Ecos e MCP" />
   </picture>
 </p>
 
@@ -11,7 +11,7 @@
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/link-portfolio-dark.svg" />
       <source media="(prefers-color-scheme: light)" srcset="./assets/link-portfolio-light.svg" />
-      <img height="36" src="./assets/link-portfolio-dark.svg" alt="Portfólio sampaiodev.com.br" />
+      <img height="38" src="./assets/link-portfolio-dark.svg" alt="Portfólio sampaiodev.com.br" />
     </picture>
   </a>
   &nbsp;
@@ -19,7 +19,7 @@
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/link-linkedin-dark.svg" />
       <source media="(prefers-color-scheme: light)" srcset="./assets/link-linkedin-light.svg" />
-      <img height="36" src="./assets/link-linkedin-dark.svg" alt="LinkedIn de Gabriel Sampaio" />
+      <img height="38" src="./assets/link-linkedin-dark.svg" alt="LinkedIn de Gabriel Sampaio" />
     </picture>
   </a>
   &nbsp;
@@ -27,80 +27,67 @@
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/link-instagram-dark.svg" />
       <source media="(prefers-color-scheme: light)" srcset="./assets/link-instagram-light.svg" />
-      <img height="36" src="./assets/link-instagram-dark.svg" alt="Instagram @sampaiodev_" />
+      <img height="38" src="./assets/link-instagram-dark.svg" alt="Instagram @sampaiodev_" />
     </picture>
   </a>
 </p>
 
----
-
-Desenvolvedor de software focado em **APIs, integrações, automações de produção, agentes de IA/MCP e infraestrutura Linux containerizada**, trabalhando no dia a dia com **Python, TypeScript e Go**. Cursando Análise e Desenvolvimento de Sistemas · Inglês avançado · Itaquaquecetuba, SP.
-
-## Em produção — impacto mensurável (2026)
-
-**Automações, Agentes & Self-Hosted · MEI (Abr/2026 – atual)**
-- Integrações REST, webhooks e automações de atendimento via Instagram e WhatsApp: **14+ workflows n8n** operando com **20.798 execuções**, **2,8% de falhas** e **1,43 s de tempo médio** (recorte de 2026).
-- Construção de agentes de IA e RAG, incluindo **pipeline editorial de 5 agentes e 42 nós** com deduplicação, filas, retries, validação e cache.
-- Operação self-hosted em VPS Linux com Docker/Compose, PostgreSQL, Redis, Dokploy, logs e healthchecks.
-
-**Auditoria, CI/CD, Performance & Arquitetura · MVP Builders (Mai – Jul/2026)**
-- Auditoria e estabilização de app Flutter/Firestore: **10 achados no diagnóstico inicial (6 críticos)**, 16 pacotes de trabalho, 122 arquivos alterados e **177/177 testes aprovados**.
-- Migração de **12 repositórios** GitHub → GitLab CE self-hosted (runners, registry e CI/CD), contribuindo para reduzir o pipeline de **~35 min para < 5 min**.
-- Arquitetura de migração Bubble → AWS e testes de carga com **k6/Locust** (**~2,5 milhões de requisições em 30 min**, cenários de 15–30 mil VUs); latência de arquivos via **Cloudflare R2** reduzida de **~1 s para 5–20 ms**.
-- Especificação técnica de portal acessível (**Next.js, NestJS, Prisma, PostgreSQL, PgBouncer, Redis, Docker**) e documentação de arquitetura, segurança e IaC (**Terraform/AWS**).
-
-## Sistemas em destaque
-
-| Repositório | O que resolve | Stack |
-|---|---|---|
-| [`meet-transcription`](https://github.com/gabedsam01/meet-transcription) | Pipeline multiusuário de transcrição de gravações do Google Meet com API/worker, fila Redis, PostgreSQL, OAuth, retries e deploy CPU-only (x86_64/ARM64). | `Python` `FastAPI` `PostgreSQL` `Redis` `Deepgram` `Whisper` `Docker` |
-| [`excalidash-v2`](https://github.com/gabedsam01/excalidash-v2) | Dashboard self-hosted para Excalidraw com colaboração, autenticação OIDC, API keys, servidor MCP e instalação rápida via GHCR. | `TypeScript` `PostgreSQL` `OIDC` `MCP` `Docker` |
-| [`gabe-whats`](https://github.com/gabedsam01/gabe-whats) | Gateway pessoal de WhatsApp desacoplado (`whatsmeow`, OpenAPI 3.1, SSE, webhooks HMAC-SHA256) + servidor **MCP stateless** com 22 tools e 3 resources. | `Go` `Huma v2` `Chi` `SQLite` `MCP` `Docker` |
-
-**Outros projetos selecionados (privados / em desenvolvimento)**
-- **ResisCore** *(em desenvolvimento)* — Aplicação industrial em `Go`, `Vue 3` e `PostgreSQL` com motor de cálculo e emissão de ordens de fabricação.
-- **NotebookLM API** *(repositório privado · case em [sampaiodev.com.br](https://sampaiodev.com.br))* — API REST não oficial em `FastAPI` com jobs assíncronos, autenticação default-deny e isolamento de sessões e artefatos por conta.
-
-## Arquitetura de referência
-
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/architecture-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/architecture-light.svg" />
-    <img width="840" src="./assets/architecture-dark.svg" alt="Pipeline de produção — arquitetura de referência" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/showcase-grid-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/showcase-grid-light.svg" />
+    <img width="880" src="./assets/showcase-grid-dark.svg" alt="Sistemas ativos em destaque" />
   </picture>
 </p>
 
-## Stack por camada
+<p align="center">
+  <a href="https://github.com/gabedsam01/squad-chat"><code>squad-chat</code></a> &nbsp;·&nbsp;
+  <a href="https://github.com/bascowave/vale-dos-ecos"><code>bascowave/vale-dos-ecos</code></a> &nbsp;·&nbsp;
+  <a href="https://github.com/gabedsam01/gabe-whats"><code>gabe-whats</code></a> &nbsp;·&nbsp;
+  <a href="https://github.com/gabedsam01/meet-transcription"><code>meet-transcription</code></a> &nbsp;·&nbsp;
+  <a href="https://github.com/gabedsam01/excalidash-v2"><code>excalidash-v2</code></a>
+</p>
 
-| Camada | Tecnologias |
-|---|---|
-| **Backend & Dados** | `Python` `FastAPI` `Go` `TypeScript` `Node.js` `NestJS` `PostgreSQL` `Prisma` `Redis` `SQL` `REST / OpenAPI` `JWT` `OAuth / OIDC` |
-| **IA, Agentes & Automações** | `n8n` `MCP` `Agentes` `LLMs` `RAG` `pgvector` `Webhooks` `OpenRouter` `Gemini` `Whisper` `Deepgram` |
-| **Infraestrutura & CI/CD** | `Docker / Compose` `Linux` `Dokploy` `GitHub Actions` `GitLab CI/CD` `AWS` `Terraform` `Cloudflare R2` `Git` |
-| **Qualidade & Interfaces** | `k6` `Locust` `pytest` `Testes automatizados` `Next.js` `Vue 3` |
-
-## GitHub Telemetry & Linguagens
+<p align="center">
+  <sub>Também em andamento / upstream: <strong>ResisCore</strong> (Go + Vue 3 + PostgreSQL, em dev) · <strong>NotebookLM API</strong> (FastAPI, privado · <a href="https://sampaiodev.com.br">case</a>) · PRs em <a href="https://github.com/agentes-chat/agentes-chat">agentes-chat/agentes-chat</a> e <a href="https://github.com/sunnypatell/ats-screener">sunnypatell/ats-screener</a></sub>
+</p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/telemetry-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/telemetry-light.svg" />
-    <img width="840" src="./assets/telemetry-dark.svg" alt="GitHub Telemetry e Linguagens" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/live-pipeline-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/live-pipeline-light.svg" />
+    <img width="880" src="./assets/live-pipeline-dark.svg" alt="Arquitetura em movimento — fluxo de agentes e infraestrutura" />
+  </picture>
+</p>
+
+## Provas de produção (2026)
+
+- **MEI · Automações, Agentes & Self-Hosted** *(Abr/2026 – atual)*: **14+ workflows n8n** em produção (**20.798 execuções**, **2,8% de falhas**, **1,43 s** de tempo médio); pipeline editorial com **5 agentes e 42 nós** (RAG, deduplicação, filas, retries e cache); operação em VPS Linux com Docker, PostgreSQL, Redis e Dokploy.
+- **MVP Builders · Full Stack, CI/CD & Performance** *(Mai – Jul/2026)*: auditoria Flutter/Firestore (**6 críticos** de 10 achados, 122 arquivos, **177/177 testes aprovados**); migração de **12 repositórios** para GitLab CE (**~35 min → < 5 min**); arquitetura Bubble → AWS com **k6/Locust (~2,5M reqs em 30 min, 15–30k VUs)** e **Cloudflare R2 (~1 s → 5–20 ms)**; especificação de portal acessível (**Next.js, NestJS, Prisma, PgBouncer, Terraform/AWS**).
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/telemetry-radar-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/telemetry-radar-light.svg" />
+    <img width="880" src="./assets/telemetry-radar-dark.svg" alt="GitHub Telemetry, Heatmap de 52 semanas, Radar de Contribuições e Donut de Linguagens" />
   </picture>
 </p>
 
 <details>
-  <summary>Como esses dados são atualizados (zero serviços de terceiros)</summary>
+  <summary><sub>Como essa telemetria e as animações funcionam (zero serviços externos)</sub></summary>
 
-  Os SVGs acima são gerados pelo script [`scripts/generate_assets.py`](./scripts/generate_assets.py) (apenas stdlib do Python 3) consultando diretamente a API GraphQL do GitHub via [`.github/workflows/update-profile.yml`](./.github/workflows/update-profile.yml), com execução diária e commit automático somente quando os números mudam. Por padrão usa o `GITHUB_TOKEN`; para incluir contribuições privadas, basta configurar o secret opcional `GH_STATS_TOKEN`.
+  <sub>Todos os 14 SVGs (Dark e Light) são gerados por <a href="./scripts/generate_assets.py"><code>scripts/generate_assets.py</code></a> (Python 3 stdlib) diretamente da API GraphQL do GitHub via <a href="./.github/workflows/update-profile.yml"><code>.github/workflows/update-profile.yml</code></a>, usando apenas CSS <code>@keyframes</code> compatíveis com o sanitizer de imagens do GitHub (sem JS, sem SMIL, respeitando <code>prefers-reduced-motion</code>). O radar inclui forks e upstream; o donut de linguagens considera apenas repositórios próprios (sem forks). Adicione o secret opcional <code>GH_STATS_TOKEN</code> para incluir contribuições privadas.</sub>
 </details>
 
----
+| Camada | Stack |
+|---|---|
+| **Backend & Dados** | `Python` `FastAPI` `Go` `TypeScript` `Node.js` `NestJS` `PostgreSQL` `Prisma` `Redis` `SQL` `REST / OpenAPI` `JWT` `OAuth / OIDC` |
+| **IA, Agentes & Automações** | `MCP` `Agentes` `LLMs` `RAG` `pgvector` `n8n` `Webhooks` `OpenRouter` `Gemini` `Whisper` `Deepgram` |
+| **Infra & CI/CD** | `Docker / Compose` `Linux` `Dokploy` `GitHub Actions` `GitLab CI/CD` `AWS` `Terraform` `Cloudflare R2` |
+| **Qualidade & Produto** | `k6` `Locust` `pytest` `WebGL` `Web Audio` `Next.js` `Vue 3` |
 
 <p align="center">
   <a href="https://sampaiodev.com.br">sampaiodev.com.br</a> &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/gabrielsampaiodesouza/">LinkedIn</a> &nbsp;·&nbsp;
   <a href="https://www.instagram.com/sampaiodev_/">Instagram</a>
 </p>
-<p align="center"><sub>Sistemas que rodam, registram erro e sobrevivem fora da máquina local.</sub></p>

@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="240" viewBox="0 0 880 240" role="img" aria-label="Arquitetura em movimento — fluxo animado de agentes e infraestrutura">
+  <title>Arquitetura em movimento</title>
+  <defs>
+    <clipPath id="lp-dark-clip">
+      <rect x="0.5" y="0.5" width="879" height="239" rx="14"/>
+    </clipPath>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Menlo, Monaco, Consolas, monospace; }
+      @keyframes pipe-right-dark {
+        from { stroke-dashoffset: 44; }
+        to { stroke-dashoffset: 0; }
+      }
+      @keyframes pipe-left-dark {
+        from { stroke-dashoffset: 0; }
+        to { stroke-dashoffset: 40; }
+      }
+      @keyframes pipe-down-dark {
+        from { stroke-dashoffset: 36; }
+        to { stroke-dashoffset: 0; }
+      }
+      @keyframes pipe-led-dark {
+        0%, 100% { opacity: 0.28; }
+        25% { opacity: 1; }
+        50% { opacity: 0.45; }
+      }
+      .flow-right { animation: pipe-right-dark 1.3s linear infinite; }
+      .flow-left { animation: pipe-left-dark 1.8s linear infinite; }
+      .flow-down { animation: pipe-down-dark 1.5s linear infinite; }
+      .led { animation: pipe-led-dark 2.8s ease-in-out infinite; }
+      @media (prefers-reduced-motion: reduce) {
+        .flow-right, .flow-left, .flow-down, .led { animation: none !important; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#lp-dark-clip)">
+    <rect x="0.5" y="0.5" width="879" height="239" rx="14" fill="#0c1118"/>
+    <text x="29" y="31" class="mono" font-size="10.2" font-weight="600" fill="#667c92" letter-spacing="0.9">ARQUITETURA EM MOVIMENTO · FLUXO DE AGENTES &amp; INFRAESTRUTURA</text>
+    <circle cx="776" cy="27.5" r="2.8" fill="#21f08a" class="led"/>
+    <text x="784" y="31" class="mono" font-size="10" fill="#21f08a">sinais ao vivo</text>
+
+    
+    <line x1="217" y1="87" x2="239" y2="87" stroke="#2c4154" stroke-width="1.5"/>
+    <line x1="217" y1="87" x2="239" y2="87" stroke="#21f08a" stroke-width="2.2" stroke-dasharray="10 34"
+          class="flow-right" style="animation-delay:0s;"/>
+    <polygon points="239,87 234,83 234,91" fill="#21f08a"/>
+    <line x1="429" y1="87" x2="451" y2="87" stroke="#2c4154" stroke-width="1.5"/>
+    <line x1="429" y1="87" x2="451" y2="87" stroke="#21f08a" stroke-width="2.2" stroke-dasharray="10 34"
+          class="flow-right" style="animation-delay:0.7s;"/>
+    <polygon points="451,87 446,83 446,91" fill="#21f08a"/>
+    <line x1="641" y1="87" x2="663" y2="87" stroke="#2c4154" stroke-width="1.5"/>
+    <line x1="641" y1="87" x2="663" y2="87" stroke="#21f08a" stroke-width="2.2" stroke-dasharray="10 34"
+          class="flow-right" style="animation-delay:1.4s;"/>
+    <polygon points="663,87 658,83 658,91" fill="#21f08a"/>
+    
+    <line x1="122" y1="122" x2="122" y2="158" stroke="#3aa0ff" stroke-opacity="0.25" stroke-width="1.4"/>
+    <line x1="122" y1="122" x2="122" y2="158" stroke="#3aa0ff" stroke-width="2" stroke-dasharray="8 28"
+          class="flow-down" style="animation-delay:0s;"/>
+    <line x1="334" y1="122" x2="334" y2="158" stroke="#00ADD8" stroke-opacity="0.25" stroke-width="1.4"/>
+    <line x1="334" y1="122" x2="334" y2="158" stroke="#00ADD8" stroke-width="2" stroke-dasharray="8 28"
+          class="flow-down" style="animation-delay:0.7s;"/>
+    <line x1="546" y1="122" x2="546" y2="158" stroke="#21f08a" stroke-opacity="0.25" stroke-width="1.4"/>
+    <line x1="546" y1="122" x2="546" y2="158" stroke="#21f08a" stroke-width="2" stroke-dasharray="8 28"
+          class="flow-down" style="animation-delay:1.4s;"/>
+    <line x1="758" y1="122" x2="758" y2="158" stroke="#ffc857" stroke-opacity="0.25" stroke-width="1.4"/>
+    <line x1="758" y1="122" x2="758" y2="158" stroke="#ffc857" stroke-width="2" stroke-dasharray="8 28"
+          class="flow-down" style="animation-delay:2.1s;"/>
+    
+    <g>
+      <rect x="29" y="52" width="186" height="70" rx="9" fill="#111923" stroke="#1e2d3b" stroke-width="1"/>
+      <rect x="30" y="53" width="184" height="3" rx="1.5" fill="#3aa0ff"/>
+      <circle cx="201" cy="71" r="3" fill="#3aa0ff" class="led" style="animation-delay:0s;"/>
+      <text x="42" y="74" class="mono" font-size="9.6" font-weight="700" fill="#eaf1f8" letter-spacing="0.3">01 · INPUT &amp; EVENTOS</text>
+      <line x1="42" y1="84" x2="202" y2="84" stroke="#1e2d3b" stroke-width="1"/>
+      <text x="42" y="106" class="sans" font-size="10.8" fill="#9bb0c4">WhatsApp · Slack · Drive · 2D</text>
+    </g>
+    <g>
+      <rect x="241" y="52" width="186" height="70" rx="9" fill="#111923" stroke="#1e2d3b" stroke-width="1"/>
+      <rect x="242" y="53" width="184" height="3" rx="1.5" fill="#00ADD8"/>
+      <circle cx="413" cy="71" r="3" fill="#00ADD8" class="led" style="animation-delay:0.7s;"/>
+      <text x="254" y="74" class="mono" font-size="9.6" font-weight="700" fill="#eaf1f8" letter-spacing="0.3">02 · API &amp; SEGURANÇA</text>
+      <line x1="254" y1="84" x2="414" y2="84" stroke="#1e2d3b" stroke-width="1"/>
+      <text x="254" y="106" class="sans" font-size="10.8" fill="#9bb0c4">Go · FastAPI · OIDC · HMAC</text>
+    </g>
+    <g>
+      <rect x="453" y="52" width="186" height="70" rx="9" fill="#111923" stroke="#1e2d3b" stroke-width="1"/>
+      <rect x="454" y="53" width="184" height="3" rx="1.5" fill="#21f08a"/>
+      <circle cx="625" cy="71" r="3" fill="#21f08a" class="led" style="animation-delay:1.4s;"/>
+      <text x="466" y="74" class="mono" font-size="9.6" font-weight="700" fill="#eaf1f8" letter-spacing="0.3">03 · AGENTES &amp; MCP</text>
+      <line x1="466" y1="84" x2="626" y2="84" stroke="#1e2d3b" stroke-width="1"/>
+      <text x="466" y="106" class="sans" font-size="10.8" fill="#9bb0c4">LLM · RAG · 22+ Tools · n8n</text>
+    </g>
+    <g>
+      <rect x="665" y="52" width="186" height="70" rx="9" fill="#111923" stroke="#1e2d3b" stroke-width="1"/>
+      <rect x="666" y="53" width="184" height="3" rx="1.5" fill="#ffc857"/>
+      <circle cx="837" cy="71" r="3" fill="#ffc857" class="led" style="animation-delay:2.1s;"/>
+      <text x="678" y="74" class="mono" font-size="9.6" font-weight="700" fill="#eaf1f8" letter-spacing="0.3">04 · SAÍDA REAL</text>
+      <line x1="678" y1="84" x2="838" y2="84" stroke="#1e2d3b" stroke-width="1"/>
+      <text x="678" y="106" class="sans" font-size="10.8" fill="#9bb0c4">Voz · WebGL · TXT · Webhooks</text>
+    </g>
+    
+    <g>
+      <rect x="29" y="158" width="186" height="54" rx="8" fill="#111923" stroke="#1e2d3b" stroke-width="1"/>
+      <circle cx="43" cy="179" r="2.8" fill="#21f08a"/>
+      <text x="52" y="182" class="mono" font-size="10.2" font-weight="600" fill="#eaf1f8">Redis Queues</text>
+      <text x="43" y="200" class="mono" font-size="9.6" fill="#667c92">filas · retries · locks</text>
+    </g>
+    <line x1="217" y1="185" x2="239" y2="185" stroke="#1e2d3b" stroke-width="1.4"/>
+    <line x1="217" y1="185" x2="239" y2="185" stroke="#3aa0ff" stroke-width="1.8" stroke-dasharray="8 32"
+          class="flow-left"/>
+    <g>
+      <rect x="241" y="158" width="186" height="54" rx="8" fill="#111923" stroke="#1e2d3b" stroke-width="1"/>
+      <circle cx="255" cy="179" r="2.8" fill="#3aa0ff"/>
+      <text x="264" y="182" class="mono" font-size="10.2" font-weight="600" fill="#eaf1f8">PostgreSQL + pgvector</text>
+      <text x="255" y="200" class="mono" font-size="9.6" fill="#667c92">persistência · RAG · cache</text>
+    </g>
+    <line x1="429" y1="185" x2="451" y2="185" stroke="#1e2d3b" stroke-width="1.4"/>
+    <line x1="429" y1="185" x2="451" y2="185" stroke="#3aa0ff" stroke-width="1.8" stroke-dasharray="8 32"
+          class="flow-left"/>
+    <g>
+      <rect x="453" y="158" width="186" height="54" rx="8" fill="#111923" stroke="#1e2d3b" stroke-width="1"/>
+      <circle cx="467" cy="179" r="2.8" fill="#a78bfa"/>
+      <text x="476" y="182" class="mono" font-size="10.2" font-weight="600" fill="#eaf1f8">Docker · Dokploy · CI</text>
+      <text x="467" y="200" class="mono" font-size="9.6" fill="#667c92">GitLab/GH · 35m → &lt;5m</text>
+    </g>
+    <line x1="641" y1="185" x2="663" y2="185" stroke="#1e2d3b" stroke-width="1.4"/>
+    <line x1="641" y1="185" x2="663" y2="185" stroke="#3aa0ff" stroke-width="1.8" stroke-dasharray="8 32"
+          class="flow-left"/>
+    <g>
+      <rect x="665" y="158" width="186" height="54" rx="8" fill="#111923" stroke="#1e2d3b" stroke-width="1"/>
+      <circle cx="679" cy="179" r="2.8" fill="#00ADD8"/>
+      <text x="688" y="182" class="mono" font-size="10.2" font-weight="600" fill="#eaf1f8">Cloudflare R2</text>
+      <text x="679" y="200" class="mono" font-size="9.6" fill="#667c92">backup · ~1s → 5–20ms</text>
+    </g>
+  </g>
+
+  <rect x="0.5" y="0.5" width="879" height="239" rx="14" fill="none" stroke="#1e2d3b" stroke-width="1"/>
+</svg>
