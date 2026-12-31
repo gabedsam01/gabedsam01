@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="140" height="36" viewBox="0 0 140 36" role="img" aria-label="LinkedIn Gabriel Sampaio">
+  <title>LinkedIn Gabriel Sampaio</title>
+  <rect x="0.5" y="0.5" width="139" height="35" rx="8" fill="#111a22" stroke="#2a3c4a" stroke-width="1"/>
+  <rect x="13" y="9" width="18" height="18" rx="4" fill="#3aa0ff"/>
+  <text x="22" y="22" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#ffffff">in</text>
+  <text x="41" y="22" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#e8eef4">LinkedIn</text>
+  <text x="125" y="22" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="11" fill="#6f8497">↗</text>
+</svg>
