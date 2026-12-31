@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="432" height="232" viewBox="0 0 432 232" role="img" aria-label="meet-transcription — Pipeline multiusuário de transcrição Google Meet.">
+  <title>meet-transcription</title>
+  <defs>
+    <clipPath id="cmt-light-clip">
+      <rect x="0.5" y="0.5" width="431" height="231" rx="14"/>
+    </clipPath>
+    <clipPath id="cmt-light-scene">
+      <rect x="14" y="14" width="404" height="98" rx="10"/>
+    </clipPath>
+    <radialGradient id="cmt-light-glow" cx="50%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#7c3aed" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#eef4fa" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Menlo, Monaco, Consolas, monospace; }
+      
+      @keyframes mt-rec-light { 0%, 100% { opacity: 1; } 50% { opacity: 0.2; } }
+      @keyframes mt-bar-light { 0%, 100% { transform: scaleY(0.25); } 50% { transform: scaleY(1); } }
+      @keyframes mt-pkt-light { from { stroke-dashoffset: 62; } to { stroke-dashoffset: 0; } }
+      @keyframes mt-line-light { 0% { transform: scaleX(0.15); } 65%, 100% { transform: scaleX(1); } }
+      .mt-r { animation: mt-rec-light 1.3s ease-in-out infinite; }
+      .mt-p { animation: mt-pkt-light 1.6s linear infinite; }
+      .mt-l { animation: mt-line-light 3.2s ease-in-out infinite; }
+      .mt-b { animation: mt-bar-light 0.9s ease-in-out infinite; }
+    
+      @media (prefers-reduced-motion: reduce) {
+        * { animation: none !important; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#cmt-light-clip)">
+    <rect x="0.5" y="0.5" width="431" height="231" rx="14" fill="#ffffff"/>
+    <rect x="0" y="0" width="432" height="3.2" fill="#7c3aed"/>
+
+    <!-- Animated visual stage -->
+    <g clip-path="url(#cmt-light-scene)">
+      <rect x="14" y="14" width="404" height="98" rx="10" fill="#eef4fa"/>
+      <rect x="14" y="14" width="404" height="98" rx="10" fill="url(#cmt-light-glow)"/>
+      
+      <!-- Left: MEET.MP4 player -->
+      <rect x="24" y="24" width="128" height="78" rx="8" fill="#f1f5f9" stroke="#d3dfeb" stroke-width="1"/>
+      <circle cx="37" cy="37" r="3.2" fill="#e11d48" class="mt-r"/>
+      <text x="45" y="40" class="mono" font-size="8.2" font-weight="700" fill="#0f172a">MEET.MP4</text>
+      <text x="142" y="40" text-anchor="end" class="mono" font-size="7.2" fill="#64748b">REC</text>
+      <g transform="translate(38, 86)">
+        <rect x="0" y="-28" width="5.5" height="28" rx="2.5" fill="#7c3aed" class="mt-b" style="animation-duration:0.65s; animation-delay:0.00s;"/><rect x="9" y="-28" width="5.5" height="28" rx="2.5" fill="#2563eb" class="mt-b" style="animation-duration:0.81s; animation-delay:0.08s;"/><rect x="18" y="-28" width="5.5" height="28" rx="2.5" fill="#7c3aed" class="mt-b" style="animation-duration:0.97s; animation-delay:0.16s;"/><rect x="27" y="-28" width="5.5" height="28" rx="2.5" fill="#2563eb" class="mt-b" style="animation-duration:1.13s; animation-delay:0.24s;"/><rect x="36" y="-28" width="5.5" height="28" rx="2.5" fill="#7c3aed" class="mt-b" style="animation-duration:0.65s; animation-delay:0.32s;"/><rect x="45" y="-28" width="5.5" height="28" rx="2.5" fill="#2563eb" class="mt-b" style="animation-duration:0.81s; animation-delay:0.40s;"/><rect x="54" y="-28" width="5.5" height="28" rx="2.5" fill="#7c3aed" class="mt-b" style="animation-duration:0.97s; animation-delay:0.48s;"/><rect x="63" y="-28" width="5.5" height="28" rx="2.5" fill="#2563eb" class="mt-b" style="animation-duration:1.13s; animation-delay:0.56s;"/><rect x="72" y="-28" width="5.5" height="28" rx="2.5" fill="#7c3aed" class="mt-b" style="animation-duration:0.65s; animation-delay:0.64s;"/><rect x="81" y="-28" width="5.5" height="28" rx="2.5" fill="#2563eb" class="mt-b" style="animation-duration:0.81s; animation-delay:0.72s;"/><rect x="90" y="-28" width="5.5" height="28" rx="2.5" fill="#7c3aed" class="mt-b" style="animation-duration:0.97s; animation-delay:0.80s;"/>
+      </g>
+
+      <!-- Center pipeline bridge -->
+      <line x1="152" y1="63" x2="278" y2="63" stroke="#7c3aed" stroke-opacity="0.3" stroke-width="3"/>
+      <line x1="152" y1="63" x2="278" y2="63" stroke="#7c3aed" stroke-width="2" stroke-dasharray="12 50" class="mt-p"/>
+      <rect x="176" y="49" width="76" height="28" rx="7" fill="#ffffff" stroke="#7c3aed" stroke-width="1.2"/>
+      <text x="214" y="61" text-anchor="middle" class="mono" font-size="7.5" font-weight="700" fill="#7c3aed">REDIS · ASR</text>
+      <text x="214" y="71" text-anchor="middle" class="mono" font-size="6.8" fill="#64748b">WHISPER CPU</text>
+
+      <!-- Right: transcript.txt being typed -->
+      <rect x="278" y="22" width="128" height="82" rx="8" fill="#f1f5f9" stroke="#059669" stroke-opacity="0.55" stroke-width="1"/>
+      <text x="289" y="37" class="mono" font-size="8.1" font-weight="700" fill="#059669">transcript.txt</text>
+      <g transform="translate(289, 48)"><rect class="mt-l" x="0" y="0" width="96" height="4.5" rx="2" fill="#475569"/></g>
+      <g transform="translate(289, 59)"><rect class="mt-l" style="animation-delay:0.35s;" x="0" y="0" width="84" height="4.5" rx="2" fill="#475569"/></g>
+      <g transform="translate(289, 70)"><rect class="mt-l" style="animation-delay:0.7s;" x="0" y="0" width="102" height="4.5" rx="2" fill="#475569"/></g>
+      <g transform="translate(289, 81)"><rect class="mt-l" style="animation-delay:1.05s;" x="0" y="0" width="66" height="4.5" rx="2" fill="#7c3aed"/></g>
+      <rect x="348" y="88" width="50" height="12" rx="6" fill="#059669" fill-opacity="0.22"/>
+      <text x="373" y="96.8" text-anchor="middle" class="mono" font-size="6.6" font-weight="700" fill="#059669">TXT READY</text>
+    
+    </g>
+    <rect x="14" y="14" width="404" height="98" rx="10" fill="none" stroke="#7c3aed" stroke-opacity="0.32" stroke-width="1"/>
+
+    <!-- Text / UX metadata -->
+    <text x="16" y="132" class="mono" font-size="9.5" font-weight="700" fill="#7c3aed" letter-spacing="0.5">AUTOR · 7★</text>
+    <text x="416" y="132" text-anchor="end" class="mono" font-size="9.5" font-weight="600" fill="#64748b">Abrir ↗</text>
+    <text x="16" y="156" class="sans" font-size="18" font-weight="800" fill="#0f172a" letter-spacing="-0.3">meet-transcription</text>
+    <text x="16" y="175" class="sans" font-size="11.6" fill="#475569">Pipeline multiusuário de transcrição Google Meet.</text>
+    <text x="16" y="191" class="sans" font-size="11.6" fill="#475569">API/worker, fila Redis, Deepgram/Whisper CPU-only.</text>
+    <rect x="16" y="200" width="54.4" height="19" rx="9.5" fill="#e6eef6" stroke="#d3dfeb" stroke-width="0.9"/><text x="43.2" y="213" text-anchor="middle" class="mono" font-size="9.4" font-weight="600" fill="#475569">Python</text><rect x="76" y="200" width="60.8" height="19" rx="9.5" fill="#e6eef6" stroke="#d3dfeb" stroke-width="0.9"/><text x="106.4" y="213" text-anchor="middle" class="mono" font-size="9.4" font-weight="600" fill="#475569">FastAPI</text><rect x="142" y="200" width="48.0" height="19" rx="9.5" fill="#e6eef6" stroke="#d3dfeb" stroke-width="0.9"/><text x="166.0" y="213" text-anchor="middle" class="mono" font-size="9.4" font-weight="600" fill="#475569">Redis</text><rect x="196" y="200" width="80.0" height="19" rx="9.5" fill="#e6eef6" stroke="#d3dfeb" stroke-width="0.9"/><text x="236.0" y="213" text-anchor="middle" class="mono" font-size="9.4" font-weight="600" fill="#475569">PostgreSQL</text>
+  </g>
+
+  <rect x="0.5" y="0.5" width="431" height="231" rx="14" fill="none" stroke="#d3dfeb" stroke-width="1.1"/>
+</svg>
