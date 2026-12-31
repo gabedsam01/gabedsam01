@@ -1,139 +1,139 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="240" viewBox="0 0 880 240" role="img" aria-label="Arquitetura em movimento — fluxo animado de agentes e infraestrutura">
-  <title>Arquitetura em movimento</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="288" viewBox="0 0 880 288" role="img" aria-label="Arquitetura em movimento e provas de produção 2026">
+  <title>Arquitetura em movimento e provas de produção</title>
   <defs>
-    <clipPath id="lp-light-clip">
-      <rect x="0.5" y="0.5" width="879" height="239" rx="14"/>
+    <clipPath id="lp3-light-clip">
+      <rect x="0.5" y="0.5" width="879" height="287" rx="16"/>
     </clipPath>
     <style>
       .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
       .mono { font-family: ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Menlo, Monaco, Consolas, monospace; }
-      @keyframes pipe-right-light {
-        from { stroke-dashoffset: 44; }
-        to { stroke-dashoffset: 0; }
-      }
-      @keyframes pipe-left-light {
-        from { stroke-dashoffset: 0; }
-        to { stroke-dashoffset: 40; }
-      }
-      @keyframes pipe-down-light {
-        from { stroke-dashoffset: 36; }
-        to { stroke-dashoffset: 0; }
-      }
-      @keyframes pipe-led-light {
-        0%, 100% { opacity: 0.28; }
-        25% { opacity: 1; }
-        50% { opacity: 0.45; }
-      }
-      .flow-right { animation: pipe-right-light 1.3s linear infinite; }
-      .flow-left { animation: pipe-left-light 1.8s linear infinite; }
-      .flow-down { animation: pipe-down-light 1.5s linear infinite; }
-      .led { animation: pipe-led-light 2.8s ease-in-out infinite; }
+      @keyframes lp3-right-light { from { stroke-dashoffset: 44; } to { stroke-dashoffset: 0; } }
+      @keyframes lp3-left-light { from { stroke-dashoffset: 0; } to { stroke-dashoffset: 40; } }
+      @keyframes lp3-down-light { from { stroke-dashoffset: 36; } to { stroke-dashoffset: 0; } }
+      @keyframes lp3-led-light { 0%, 100% { opacity: 0.35; } 30% { opacity: 1; } 60% { opacity: 0.55; } }
+      @keyframes lp3-wave-light { 0%, 100% { stroke-opacity: 0.28; } 25% { stroke-opacity: 0.95; } 55% { stroke-opacity: 0.35; } }
+      @keyframes lp3-ping-light { 0% { transform: scale(0.7); opacity: 0.9; } 100% { transform: scale(2.1); opacity: 0; } }
+      @keyframes lp3-eq-light { 0%, 100% { transform: scaleY(0.3); } 50% { transform: scaleY(1); } }
+      .flow-right { animation: lp3-right-light 1.2s linear infinite; }
+      .flow-left { animation: lp3-left-light 1.6s linear infinite; }
+      .flow-down { animation: lp3-down-light 1.35s linear infinite; }
+      .led { animation: lp3-led-light 2.8s ease-in-out infinite; }
+      .stage-wave { animation: lp3-wave-light 3s ease-in-out infinite; }
+      .lp-ping { animation: lp3-ping-light 1.9s ease-out infinite; }
+      .lpeq1 { animation: lp3-eq-light 0.9s ease-in-out infinite; }
+      .lpeq2 { animation: lp3-eq-light 0.75s ease-in-out 0.2s infinite; }
+      .lpeq3 { animation: lp3-eq-light 1.05s ease-in-out 0.35s infinite; }
       @media (prefers-reduced-motion: reduce) {
-        .flow-right, .flow-left, .flow-down, .led { animation: none !important; }
+        * { animation: none !important; }
       }
     </style>
   </defs>
 
-  <g clip-path="url(#lp-light-clip)">
-    <rect x="0.5" y="0.5" width="879" height="239" rx="14" fill="#ffffff"/>
-    <text x="29" y="31" class="mono" font-size="10.2" font-weight="600" fill="#64748b" letter-spacing="0.9">ARQUITETURA EM MOVIMENTO · FLUXO DE AGENTES &amp; INFRAESTRUTURA</text>
-    <circle cx="776" cy="27.5" r="2.8" fill="#059669" class="led"/>
-    <text x="784" y="31" class="mono" font-size="10" fill="#059669">sinais ao vivo</text>
+  <g clip-path="url(#lp3-light-clip)">
+    <rect x="0.5" y="0.5" width="879" height="287" rx="16" fill="#ffffff"/>
+    <text x="29" y="31" class="mono" font-size="10.2" font-weight="700" fill="#64748b" letter-spacing="0.9">ARQUITETURA EM MOVIMENTO · FLUXO DE AGENTES &amp; PROVAS DE PRODUÇÃO</text>
+    <circle cx="776" cy="27.5" r="3" fill="#059669" class="led"/>
+    <text x="785" y="31" class="mono" font-size="10" font-weight="600" fill="#059669">sinais ao vivo</text>
 
     
-    <line x1="217" y1="87" x2="239" y2="87" stroke="#b8c9d9" stroke-width="1.5"/>
-    <line x1="217" y1="87" x2="239" y2="87" stroke="#059669" stroke-width="2.2" stroke-dasharray="10 34"
-          class="flow-right" style="animation-delay:0s;"/>
-    <polygon points="239,87 234,83 234,91" fill="#059669"/>
-    <line x1="429" y1="87" x2="451" y2="87" stroke="#b8c9d9" stroke-width="1.5"/>
-    <line x1="429" y1="87" x2="451" y2="87" stroke="#059669" stroke-width="2.2" stroke-dasharray="10 34"
-          class="flow-right" style="animation-delay:0.7s;"/>
-    <polygon points="451,87 446,83 446,91" fill="#059669"/>
-    <line x1="641" y1="87" x2="663" y2="87" stroke="#b8c9d9" stroke-width="1.5"/>
-    <line x1="641" y1="87" x2="663" y2="87" stroke="#059669" stroke-width="2.2" stroke-dasharray="10 34"
-          class="flow-right" style="animation-delay:1.4s;"/>
-    <polygon points="663,87 658,83 658,91" fill="#059669"/>
+    <line x1="217" y1="89" x2="239" y2="89" stroke="#059669" stroke-opacity="0.2" stroke-width="5"/>
+    <line x1="217" y1="89" x2="239" y2="89" stroke="#059669" stroke-width="2.4" stroke-dasharray="12 32" class="flow-right" style="animation-delay:0s;"/>
+    <polygon points="239,89 233.5,84.5 233.5,93.5" fill="#059669"/>
+    <line x1="429" y1="89" x2="451" y2="89" stroke="#059669" stroke-opacity="0.2" stroke-width="5"/>
+    <line x1="429" y1="89" x2="451" y2="89" stroke="#059669" stroke-width="2.4" stroke-dasharray="12 32" class="flow-right" style="animation-delay:0.75s;"/>
+    <polygon points="451,89 445.5,84.5 445.5,93.5" fill="#059669"/>
+    <line x1="641" y1="89" x2="663" y2="89" stroke="#059669" stroke-opacity="0.2" stroke-width="5"/>
+    <line x1="641" y1="89" x2="663" y2="89" stroke="#059669" stroke-width="2.4" stroke-dasharray="12 32" class="flow-right" style="animation-delay:1.5s;"/>
+    <polygon points="663,89 657.5,84.5 657.5,93.5" fill="#059669"/>
     
-    <line x1="122" y1="122" x2="122" y2="158" stroke="#2563eb" stroke-opacity="0.25" stroke-width="1.4"/>
-    <line x1="122" y1="122" x2="122" y2="158" stroke="#2563eb" stroke-width="2" stroke-dasharray="8 28"
-          class="flow-down" style="animation-delay:0s;"/>
-    <line x1="334" y1="122" x2="334" y2="158" stroke="#0284c7" stroke-opacity="0.25" stroke-width="1.4"/>
-    <line x1="334" y1="122" x2="334" y2="158" stroke="#0284c7" stroke-width="2" stroke-dasharray="8 28"
-          class="flow-down" style="animation-delay:0.7s;"/>
-    <line x1="546" y1="122" x2="546" y2="158" stroke="#059669" stroke-opacity="0.25" stroke-width="1.4"/>
-    <line x1="546" y1="122" x2="546" y2="158" stroke="#059669" stroke-width="2" stroke-dasharray="8 28"
-          class="flow-down" style="animation-delay:1.4s;"/>
-    <line x1="758" y1="122" x2="758" y2="158" stroke="#d97706" stroke-opacity="0.25" stroke-width="1.4"/>
-    <line x1="758" y1="122" x2="758" y2="158" stroke="#d97706" stroke-width="2" stroke-dasharray="8 28"
-          class="flow-down" style="animation-delay:2.1s;"/>
+    <line x1="122" y1="126" x2="122" y2="162" stroke="#2563eb" stroke-opacity="0.22" stroke-width="4.5"/>
+    <line x1="122" y1="126" x2="122" y2="162" stroke="#2563eb" stroke-width="2.2" stroke-dasharray="10 26" class="flow-down" style="animation-delay:0s;"/>
+    <line x1="334" y1="126" x2="334" y2="162" stroke="#0284c7" stroke-opacity="0.22" stroke-width="4.5"/>
+    <line x1="334" y1="126" x2="334" y2="162" stroke="#0284c7" stroke-width="2.2" stroke-dasharray="10 26" class="flow-down" style="animation-delay:0.75s;"/>
+    <line x1="546" y1="126" x2="546" y2="162" stroke="#059669" stroke-opacity="0.22" stroke-width="4.5"/>
+    <line x1="546" y1="126" x2="546" y2="162" stroke="#059669" stroke-width="2.2" stroke-dasharray="10 26" class="flow-down" style="animation-delay:1.5s;"/>
+    <line x1="758" y1="126" x2="758" y2="162" stroke="#d97706" stroke-opacity="0.22" stroke-width="4.5"/>
+    <line x1="758" y1="126" x2="758" y2="162" stroke="#d97706" stroke-width="2.2" stroke-dasharray="10 26" class="flow-down" style="animation-delay:2.25s;"/>
     
     <g>
-      <rect x="29" y="52" width="186" height="70" rx="9" fill="#f1f5f9" stroke="#d5e0ea" stroke-width="1"/>
-      <rect x="30" y="53" width="184" height="3" rx="1.5" fill="#2563eb"/>
-      <circle cx="201" cy="71" r="3" fill="#2563eb" class="led" style="animation-delay:0s;"/>
-      <text x="42" y="74" class="mono" font-size="9.6" font-weight="700" fill="#0f172a" letter-spacing="0.3">01 · INPUT &amp; EVENTOS</text>
-      <line x1="42" y1="84" x2="202" y2="84" stroke="#d5e0ea" stroke-width="1"/>
-      <text x="42" y="106" class="sans" font-size="10.8" fill="#475569">WhatsApp · Slack · Drive · 2D</text>
+      <rect x="29" y="52" width="186" height="74" rx="10" fill="#f1f5f9" stroke="#2563eb" stroke-opacity="0.35" stroke-width="1.2" class="stage-wave" style="animation-delay:0s;"/>
+      <rect x="30" y="53" width="184" height="3.2" rx="1.5" fill="#2563eb"/>
+      <text x="42" y="75" class="mono" font-size="9.8" font-weight="700" fill="#0f172a" letter-spacing="0.4">01 · INPUT</text>
+      <line x1="42" y1="88" x2="202" y2="88" stroke="#d3dfeb" stroke-width="1"/>
+      <text x="42" y="110" class="sans" font-size="10.8" fill="#475569">WhatsApp · Slack · Drive · 2D</text>
+      <g transform="translate(190, 82)"><circle class="lp-ping" cx="0" cy="0" r="6" fill="none" stroke="#2563eb" stroke-width="1.4"/><circle cx="0" cy="0" r="3" fill="#2563eb"/></g>
     </g>
     <g>
-      <rect x="241" y="52" width="186" height="70" rx="9" fill="#f1f5f9" stroke="#d5e0ea" stroke-width="1"/>
-      <rect x="242" y="53" width="184" height="3" rx="1.5" fill="#0284c7"/>
-      <circle cx="413" cy="71" r="3" fill="#0284c7" class="led" style="animation-delay:0.7s;"/>
-      <text x="254" y="74" class="mono" font-size="9.6" font-weight="700" fill="#0f172a" letter-spacing="0.3">02 · API &amp; SEGURANÇA</text>
-      <line x1="254" y1="84" x2="414" y2="84" stroke="#d5e0ea" stroke-width="1"/>
-      <text x="254" y="106" class="sans" font-size="10.8" fill="#475569">Go · FastAPI · OIDC · HMAC</text>
+      <rect x="241" y="52" width="186" height="74" rx="10" fill="#f1f5f9" stroke="#0284c7" stroke-opacity="0.35" stroke-width="1.2" class="stage-wave" style="animation-delay:0.75s;"/>
+      <rect x="242" y="53" width="184" height="3.2" rx="1.5" fill="#0284c7"/>
+      <text x="254" y="75" class="mono" font-size="9.8" font-weight="700" fill="#0f172a" letter-spacing="0.4">02 · API &amp; AUTH</text>
+      <line x1="254" y1="88" x2="414" y2="88" stroke="#d3dfeb" stroke-width="1"/>
+      <text x="254" y="110" class="sans" font-size="10.8" fill="#475569">Go · FastAPI · OIDC · HMAC</text>
+      <rect x="380" y="64" width="32" height="14" rx="7" fill="#0284c7" fill-opacity="0.2" class="led" style="animation-delay:0.75s;"/><text x="396" y="73.5" text-anchor="middle" class="mono" font-size="7" font-weight="700" fill="#0284c7">OK</text>
     </g>
     <g>
-      <rect x="453" y="52" width="186" height="70" rx="9" fill="#f1f5f9" stroke="#d5e0ea" stroke-width="1"/>
-      <rect x="454" y="53" width="184" height="3" rx="1.5" fill="#059669"/>
-      <circle cx="625" cy="71" r="3" fill="#059669" class="led" style="animation-delay:1.4s;"/>
-      <text x="466" y="74" class="mono" font-size="9.6" font-weight="700" fill="#0f172a" letter-spacing="0.3">03 · AGENTES &amp; MCP</text>
-      <line x1="466" y1="84" x2="626" y2="84" stroke="#d5e0ea" stroke-width="1"/>
-      <text x="466" y="106" class="sans" font-size="10.8" fill="#475569">LLM · RAG · 22+ Tools · n8n</text>
+      <rect x="453" y="52" width="186" height="74" rx="10" fill="#f1f5f9" stroke="#059669" stroke-opacity="0.35" stroke-width="1.2" class="stage-wave" style="animation-delay:1.5s;"/>
+      <rect x="454" y="53" width="184" height="3.2" rx="1.5" fill="#059669"/>
+      <text x="466" y="75" class="mono" font-size="9.8" font-weight="700" fill="#0f172a" letter-spacing="0.4">03 · AGENTES</text>
+      <line x1="466" y1="88" x2="626" y2="88" stroke="#d3dfeb" stroke-width="1"/>
+      <text x="466" y="110" class="sans" font-size="10.8" fill="#475569">LLM · RAG · 22+ Tools · n8n</text>
+      <g transform="translate(614, 73)"><line x1="-10" y1="5" x2="0" y2="-6" stroke="#059669" stroke-width="1"/><line x1="0" y1="-6" x2="10" y2="5" stroke="#059669" stroke-width="1"/><line x1="-10" y1="5" x2="10" y2="5" stroke="#059669" stroke-width="1"/><circle cx="-10" cy="5" r="2.6" fill="#059669" class="led"/><circle cx="0" cy="-6" r="2.6" fill="#0284c7" class="led" style="animation-delay:0.4s;"/><circle cx="10" cy="5" r="2.6" fill="#059669" class="led" style="animation-delay:0.8s;"/></g>
     </g>
     <g>
-      <rect x="665" y="52" width="186" height="70" rx="9" fill="#f1f5f9" stroke="#d5e0ea" stroke-width="1"/>
-      <rect x="666" y="53" width="184" height="3" rx="1.5" fill="#d97706"/>
-      <circle cx="837" cy="71" r="3" fill="#d97706" class="led" style="animation-delay:2.1s;"/>
-      <text x="678" y="74" class="mono" font-size="9.6" font-weight="700" fill="#0f172a" letter-spacing="0.3">04 · SAÍDA REAL</text>
-      <line x1="678" y1="84" x2="838" y2="84" stroke="#d5e0ea" stroke-width="1"/>
-      <text x="678" y="106" class="sans" font-size="10.8" fill="#475569">Voz · WebGL · TXT · Webhooks</text>
+      <rect x="665" y="52" width="186" height="74" rx="10" fill="#f1f5f9" stroke="#d97706" stroke-opacity="0.35" stroke-width="1.2" class="stage-wave" style="animation-delay:2.25s;"/>
+      <rect x="666" y="53" width="184" height="3.2" rx="1.5" fill="#d97706"/>
+      <text x="678" y="75" class="mono" font-size="9.8" font-weight="700" fill="#0f172a" letter-spacing="0.4">04 · SAÍDA REAL</text>
+      <line x1="678" y1="88" x2="838" y2="88" stroke="#d3dfeb" stroke-width="1"/>
+      <text x="678" y="110" class="sans" font-size="10.8" fill="#475569">Voz · WebGL · TXT · Webhooks</text>
+      <g transform="translate(814, 81)"><rect x="0" y="-16" width="4" height="16" rx="2" fill="#d97706" class="lpeq1"/><rect x="6" y="-16" width="4" height="16" rx="2" fill="#059669" class="lpeq2"/><rect x="12" y="-16" width="4" height="16" rx="2" fill="#d97706" class="lpeq3"/><rect x="18" y="-16" width="4" height="16" rx="2" fill="#0284c7" class="lpeq2"/></g>
     </g>
     
     <g>
-      <rect x="29" y="158" width="186" height="54" rx="8" fill="#f1f5f9" stroke="#d5e0ea" stroke-width="1"/>
-      <circle cx="43" cy="179" r="2.8" fill="#059669"/>
-      <text x="52" y="182" class="mono" font-size="10.2" font-weight="600" fill="#0f172a">Redis Queues</text>
-      <text x="43" y="200" class="mono" font-size="9.6" fill="#64748b">filas · retries · locks</text>
+      <rect x="29" y="162" width="186" height="54" rx="8" fill="#f1f5f9" stroke="#d3dfeb" stroke-width="1"/>
+      <circle cx="43" cy="183" r="3" fill="#059669" class="led" style="animation-delay:0.0s;"/>
+      <text x="53" y="186" class="mono" font-size="10.2" font-weight="700" fill="#0f172a">Redis Queues</text>
+      <text x="43" y="204" class="mono" font-size="9.5" fill="#64748b">filas · retries · locks</text>
     </g>
-    <line x1="217" y1="185" x2="239" y2="185" stroke="#d5e0ea" stroke-width="1.4"/>
-    <line x1="217" y1="185" x2="239" y2="185" stroke="#2563eb" stroke-width="1.8" stroke-dasharray="8 32"
-          class="flow-left"/>
+    <line x1="217" y1="189" x2="239" y2="189" stroke="#2563eb" stroke-opacity="0.22" stroke-width="4.5"/>
+    <line x1="217" y1="189" x2="239" y2="189" stroke="#2563eb" stroke-width="2" stroke-dasharray="10 30" class="flow-left"/>
     <g>
-      <rect x="241" y="158" width="186" height="54" rx="8" fill="#f1f5f9" stroke="#d5e0ea" stroke-width="1"/>
-      <circle cx="255" cy="179" r="2.8" fill="#2563eb"/>
-      <text x="264" y="182" class="mono" font-size="10.2" font-weight="600" fill="#0f172a">PostgreSQL + pgvector</text>
-      <text x="255" y="200" class="mono" font-size="9.6" fill="#64748b">persistência · RAG · cache</text>
+      <rect x="241" y="162" width="186" height="54" rx="8" fill="#f1f5f9" stroke="#d3dfeb" stroke-width="1"/>
+      <circle cx="255" cy="183" r="3" fill="#2563eb" class="led" style="animation-delay:0.4s;"/>
+      <text x="265" y="186" class="mono" font-size="10.2" font-weight="700" fill="#0f172a">PostgreSQL + pgvector</text>
+      <text x="255" y="204" class="mono" font-size="9.5" fill="#64748b">persistência · RAG · cache</text>
     </g>
-    <line x1="429" y1="185" x2="451" y2="185" stroke="#d5e0ea" stroke-width="1.4"/>
-    <line x1="429" y1="185" x2="451" y2="185" stroke="#2563eb" stroke-width="1.8" stroke-dasharray="8 32"
-          class="flow-left"/>
+    <line x1="429" y1="189" x2="451" y2="189" stroke="#2563eb" stroke-opacity="0.22" stroke-width="4.5"/>
+    <line x1="429" y1="189" x2="451" y2="189" stroke="#2563eb" stroke-width="2" stroke-dasharray="10 30" class="flow-left"/>
     <g>
-      <rect x="453" y="158" width="186" height="54" rx="8" fill="#f1f5f9" stroke="#d5e0ea" stroke-width="1"/>
-      <circle cx="467" cy="179" r="2.8" fill="#7c3aed"/>
-      <text x="476" y="182" class="mono" font-size="10.2" font-weight="600" fill="#0f172a">Docker · Dokploy · CI</text>
-      <text x="467" y="200" class="mono" font-size="9.6" fill="#64748b">GitLab/GH · 35m → &lt;5m</text>
+      <rect x="453" y="162" width="186" height="54" rx="8" fill="#f1f5f9" stroke="#d3dfeb" stroke-width="1"/>
+      <circle cx="467" cy="183" r="3" fill="#7c3aed" class="led" style="animation-delay:0.8s;"/>
+      <text x="477" y="186" class="mono" font-size="10.2" font-weight="700" fill="#0f172a">Docker · Dokploy · CI</text>
+      <text x="467" y="204" class="mono" font-size="9.5" fill="#64748b">GitLab/GH · 35m → &lt;5m</text>
     </g>
-    <line x1="641" y1="185" x2="663" y2="185" stroke="#d5e0ea" stroke-width="1.4"/>
-    <line x1="641" y1="185" x2="663" y2="185" stroke="#2563eb" stroke-width="1.8" stroke-dasharray="8 32"
-          class="flow-left"/>
+    <line x1="641" y1="189" x2="663" y2="189" stroke="#2563eb" stroke-opacity="0.22" stroke-width="4.5"/>
+    <line x1="641" y1="189" x2="663" y2="189" stroke="#2563eb" stroke-width="2" stroke-dasharray="10 30" class="flow-left"/>
     <g>
-      <rect x="665" y="158" width="186" height="54" rx="8" fill="#f1f5f9" stroke="#d5e0ea" stroke-width="1"/>
-      <circle cx="679" cy="179" r="2.8" fill="#0284c7"/>
-      <text x="688" y="182" class="mono" font-size="10.2" font-weight="600" fill="#0f172a">Cloudflare R2</text>
-      <text x="679" y="200" class="mono" font-size="9.6" fill="#64748b">backup · ~1s → 5–20ms</text>
+      <rect x="665" y="162" width="186" height="54" rx="8" fill="#f1f5f9" stroke="#d3dfeb" stroke-width="1"/>
+      <circle cx="679" cy="183" r="3" fill="#0284c7" class="led" style="animation-delay:1.2s;"/>
+      <text x="689" y="186" class="mono" font-size="10.2" font-weight="700" fill="#0f172a">Cloudflare R2</text>
+      <text x="679" y="204" class="mono" font-size="9.5" fill="#64748b">backup · ~1s → 5–20ms</text>
     </g>
+
+    <line x1="29" y1="226" x2="851" y2="226" stroke="#d3dfeb" stroke-width="1" stroke-dasharray="3 4"/>
+    
+    <rect x="29" y="236" width="208" height="30" rx="8" fill="#f1f5f9" stroke="#059669" stroke-opacity="0.4" stroke-width="1"/>
+    <circle cx="42" cy="251" r="2.8" fill="#059669" class="led" style="animation-delay:0.00s;"/>
+    <text x="52" y="254.5" class="mono" font-size="9.8" font-weight="600" fill="#0f172a">n8n · 20.798 execs (1,43s)</text>
+    <rect x="249" y="236" width="210" height="30" rx="8" fill="#f1f5f9" stroke="#2563eb" stroke-opacity="0.4" stroke-width="1"/>
+    <circle cx="262" cy="251" r="2.8" fill="#2563eb" class="led" style="animation-delay:0.35s;"/>
+    <text x="272" y="254.5" class="mono" font-size="9.8" font-weight="600" fill="#0f172a">CI/CD · 35m → &lt;5m (12 repos)</text>
+    <rect x="471" y="236" width="188" height="30" rx="8" fill="#f1f5f9" stroke="#d97706" stroke-opacity="0.4" stroke-width="1"/>
+    <circle cx="484" cy="251" r="2.8" fill="#d97706" class="led" style="animation-delay:0.70s;"/>
+    <text x="494" y="254.5" class="mono" font-size="9.8" font-weight="600" fill="#0f172a">k6 · 2,5M reqs / 30m</text>
+    <rect x="671" y="236" width="180" height="30" rx="8" fill="#f1f5f9" stroke="#0284c7" stroke-opacity="0.4" stroke-width="1"/>
+    <circle cx="684" cy="251" r="2.8" fill="#0284c7" class="led" style="animation-delay:1.05s;"/>
+    <text x="694" y="254.5" class="mono" font-size="9.8" font-weight="600" fill="#0f172a">R2 · ~1s → 5–20ms</text>
   </g>
 
-  <rect x="0.5" y="0.5" width="879" height="239" rx="14" fill="none" stroke="#d5e0ea" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="879" height="287" rx="16" fill="none" stroke="#d3dfeb" stroke-width="1.2"/>
 </svg>

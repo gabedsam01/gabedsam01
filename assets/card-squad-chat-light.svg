@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="432" height="232" viewBox="0 0 432 232" role="img" aria-label="squad-chat — Slack self-hosted onde times e agentes IA colaboram.">
+  <title>squad-chat</title>
+  <defs>
+    <clipPath id="csq-light-clip">
+      <rect x="0.5" y="0.5" width="431" height="231" rx="14"/>
+    </clipPath>
+    <clipPath id="csq-light-scene">
+      <rect x="14" y="14" width="404" height="98" rx="10"/>
+    </clipPath>
+    <radialGradient id="csq-light-glow" cx="50%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#2563eb" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#eef4fa" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Menlo, Monaco, Consolas, monospace; }
+      
+      @keyframes sc-bounce-light { 0%, 100% { transform: translateY(0px); opacity: 0.45; } 50% { transform: translateY(-4px); opacity: 1; } }
+      @keyframes sc-eq-light { 0%, 100% { transform: scaleY(0.28); } 50% { transform: scaleY(1); } }
+      @keyframes sc-ring-light { 0% { transform: scale(0.75); opacity: 0.85; } 100% { transform: scale(1.9); opacity: 0; } }
+      @keyframes sc-msg-light { 0%, 100% { opacity: 1; } 50% { opacity: 0.72; } }
+      .td1 { animation: sc-bounce-light 1.2s ease-in-out infinite; }
+      .td2 { animation: sc-bounce-light 1.2s ease-in-out 0.18s infinite; }
+      .td3 { animation: sc-bounce-light 1.2s ease-in-out 0.36s infinite; }
+      .eqb1 { animation: sc-eq-light 0.95s ease-in-out infinite; }
+      .eqb2 { animation: sc-eq-light 0.75s ease-in-out 0.15s infinite; }
+      .eqb3 { animation: sc-eq-light 1.1s ease-in-out 0.3s infinite; }
+      .eqb4 { animation: sc-eq-light 0.8s ease-in-out 0.45s infinite; }
+      .eqb5 { animation: sc-eq-light 1.0s ease-in-out 0.2s infinite; }
+      .eqb6 { animation: sc-eq-light 0.85s ease-in-out 0.55s infinite; }
+      .eqb7 { animation: sc-eq-light 1.05s ease-in-out 0.1s infinite; }
+      .sc-wave { animation: sc-ring-light 2.2s ease-out infinite; }
+      .sc-msg { animation: sc-msg-light 2.8s ease-in-out infinite; }
+    
+      @media (prefers-reduced-motion: reduce) {
+        * { animation: none !important; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#csq-light-clip)">
+    <rect x="0.5" y="0.5" width="431" height="231" rx="14" fill="#ffffff"/>
+    <rect x="0" y="0" width="432" height="3.2" fill="#2563eb"/>
+
+    <!-- Animated visual stage -->
+    <g clip-path="url(#csq-light-scene)">
+      <rect x="14" y="14" width="404" height="98" rx="10" fill="#eef4fa"/>
+      <rect x="14" y="14" width="404" height="98" rx="10" fill="url(#csq-light-glow)"/>
+      
+      <!-- Mini Slack/Squad channels sidebar -->
+      <rect x="26" y="24" width="66" height="78" rx="6" fill="#f1f5f9" stroke="#d3dfeb" stroke-width="0.9"/>
+      <rect x="31" y="32" width="56" height="14" rx="3" fill="#2563eb" fill-opacity="0.22"/>
+      <text x="36" y="42" class="mono" font-size="8.2" font-weight="700" fill="#2563eb">#geral</text>
+      <text x="36" y="59" class="mono" font-size="8.2" fill="#64748b">#voice</text>
+      <text x="36" y="75" class="mono" font-size="8.2" fill="#059669">@agent</text>
+      <circle cx="78" cy="72.5" r="2.3" fill="#059669"/>
+      <text x="36" y="92" class="mono" font-size="8.2" fill="#64748b">#deploys</text>
+
+      <!-- Chat bubbles -->
+      <g class="sc-msg">
+        <circle cx="110" cy="37" r="7" fill="#2563eb"/>
+        <text x="110" y="40" text-anchor="middle" class="sans" font-size="7.5" font-weight="700" fill="#ffffff">G</text>
+        <rect x="122" y="27" width="124" height="20" rx="6" fill="#e2e8f0" stroke="#d3dfeb" stroke-width="0.8"/>
+        <text x="130" y="40" class="sans" font-size="8.6" fill="#0f172a">Roda os testes do PR #52?</text>
+      </g>
+      <g>
+        <rect x="103" y="54" width="14" height="14" rx="4" fill="#059669"/>
+        <circle cx="107.5" cy="60" r="1.4" fill="#09101a"/>
+        <circle cx="112.5" cy="60" r="1.4" fill="#09101a"/>
+        <rect x="122" y="52" width="136" height="20" rx="6" fill="#059669" fill-opacity="0.16" stroke="#059669" stroke-opacity="0.55" stroke-width="0.8"/>
+        <text x="130" y="65" class="mono" font-size="8.3" fill="#059669">✓ MCP: voice + mobile OK</text>
+      </g>
+      <!-- Typing indicator dots -->
+      <rect x="122" y="79" width="38" height="16" rx="8" fill="#f1f5f9" stroke="#d3dfeb" stroke-width="0.8"/>
+      <g transform="translate(132, 87)"><circle class="td1" cx="0" cy="0" r="2.2" fill="#2563eb"/></g>
+      <g transform="translate(141, 87)"><circle class="td2" cx="0" cy="0" r="2.2" fill="#059669"/></g>
+      <g transform="translate(150, 87)"><circle class="td3" cx="0" cy="0" r="2.2" fill="#2563eb"/></g>
+      <text x="167" y="90" class="mono" font-size="8" fill="#64748b">agente digitando...</text>
+
+      <!-- Right Voice Call panel -->
+      <rect x="272" y="24" width="134" height="78" rx="8" fill="#f1f5f9" stroke="#2563eb" stroke-opacity="0.45" stroke-width="1"/>
+      <text x="282" y="38" class="mono" font-size="8.2" font-weight="700" fill="#2563eb">VOICE · IA</text>
+      <circle cx="394" cy="35" r="2.6" fill="#059669"/>
+      <g transform="translate(298, 69)">
+        <circle class="sc-wave" cx="0" cy="0" r="11" fill="none" stroke="#059669" stroke-width="1.3"/>
+        <circle cx="0" cy="0" r="11" fill="#2563eb" fill-opacity="0.22" stroke="#2563eb" stroke-width="1.2"/>
+        <circle cx="-3" cy="-1.5" r="1.5" fill="#059669"/>
+        <circle cx="3" cy="-1.5" r="1.5" fill="#059669"/>
+        <path d="M -3.5 3.5 Q 0 6, 3.5 3.5" fill="none" stroke="#059669" stroke-width="1.2" stroke-linecap="round"/>
+      </g>
+      <g transform="translate(324, 86)">
+        <rect x="0" y="-32" width="6" height="32" rx="3" fill="#2563eb" class="eqb1"/>
+        <rect x="10" y="-32" width="6" height="32" rx="3" fill="#0284c7" class="eqb2"/>
+        <rect x="20" y="-32" width="6" height="32" rx="3" fill="#059669" class="eqb3"/>
+        <rect x="30" y="-32" width="6" height="32" rx="3" fill="#2563eb" class="eqb4"/>
+        <rect x="40" y="-32" width="6" height="32" rx="3" fill="#059669" class="eqb5"/>
+        <rect x="50" y="-32" width="6" height="32" rx="3" fill="#0284c7" class="eqb6"/>
+        <rect x="60" y="-32" width="6" height="32" rx="3" fill="#2563eb" class="eqb7"/>
+      </g>
+    
+    </g>
+    <rect x="14" y="14" width="404" height="98" rx="10" fill="none" stroke="#2563eb" stroke-opacity="0.32" stroke-width="1"/>
+
+    <!-- Text / UX metadata -->
+    <text x="16" y="132" class="mono" font-size="9.5" font-weight="700" fill="#2563eb" letter-spacing="0.5">FORK ATIVO · 52 PRs</text>
+    <text x="416" y="132" text-anchor="end" class="mono" font-size="9.5" font-weight="600" fill="#64748b">Abrir ↗</text>
+    <text x="16" y="156" class="sans" font-size="18" font-weight="800" fill="#0f172a" letter-spacing="-0.3">squad-chat</text>
+    <text x="16" y="175" class="sans" font-size="11.6" fill="#475569">Slack self-hosted onde times e agentes IA colaboram.</text>
+    <text x="16" y="191" class="sans" font-size="11.6" fill="#475569">Voice com IA própria, Android APK e +2 PRs no upstream.</text>
+    <rect x="16" y="200" width="80.0" height="19" rx="9.5" fill="#e6eef6" stroke="#d3dfeb" stroke-width="0.9"/><text x="56.0" y="213" text-anchor="middle" class="mono" font-size="9.4" font-weight="600" fill="#475569">TypeScript</text><rect x="102" y="200" width="67.2" height="19" rx="9.5" fill="#e6eef6" stroke="#d3dfeb" stroke-width="0.9"/><text x="135.6" y="213" text-anchor="middle" class="mono" font-size="9.4" font-weight="600" fill="#475569">Voice AI</text><rect x="175" y="200" width="60.8" height="19" rx="9.5" fill="#e6eef6" stroke="#d3dfeb" stroke-width="0.9"/><text x="205.4" y="213" text-anchor="middle" class="mono" font-size="9.4" font-weight="600" fill="#475569">Android</text><rect x="241" y="200" width="44.0" height="19" rx="9.5" fill="#e6eef6" stroke="#d3dfeb" stroke-width="0.9"/><text x="263.0" y="213" text-anchor="middle" class="mono" font-size="9.4" font-weight="600" fill="#475569">MCP</text>
+  </g>
+
+  <rect x="0.5" y="0.5" width="431" height="231" rx="14" fill="none" stroke="#d3dfeb" stroke-width="1.1"/>
+</svg>

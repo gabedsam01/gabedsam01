@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="432" height="232" viewBox="0 0 432 232" role="img" aria-label="gabe-whats — Gateway WhatsApp (whatsmeow), SSE e webhooks HMAC.">
+  <title>gabe-whats</title>
+  <defs>
+    <clipPath id="cgw-dark-clip">
+      <rect x="0.5" y="0.5" width="431" height="231" rx="14"/>
+    </clipPath>
+    <clipPath id="cgw-dark-scene">
+      <rect x="14" y="14" width="404" height="98" rx="10"/>
+    </clipPath>
+    <radialGradient id="cgw-dark-glow" cx="50%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#00d2ff" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#0c1420" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Menlo, Monaco, Consolas, monospace; }
+      
+      @keyframes gw-eye-dark { 0%, 84%, 94%, 100% { transform: scaleY(1); } 89% { transform: scaleY(0.12); } }
+      @keyframes gw-pkt-dark { from { stroke-dashoffset: 68; } to { stroke-dashoffset: 0; } }
+      @keyframes gw-spin-dark { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+      @keyframes gw-cell-dark { 0%, 100% { opacity: 0.25; } 45% { opacity: 1; } }
+      @keyframes gw-chk-dark { 0%, 100% { opacity: 0.4; } 50% { opacity: 1; } }
+      .gw-e { animation: gw-eye-dark 4.2s ease-in-out infinite; }
+      .gw-p { animation: gw-pkt-dark 1.6s linear infinite; }
+      .gw-s { animation: gw-spin-dark 8s linear infinite; }
+      .gw-c { animation: gw-cell-dark 2.4s ease-in-out infinite; }
+      .gw-k { animation: gw-chk-dark 1.8s ease-in-out infinite; }
+    
+      @media (prefers-reduced-motion: reduce) {
+        * { animation: none !important; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#cgw-dark-clip)">
+    <rect x="0.5" y="0.5" width="431" height="231" rx="14" fill="#101826"/>
+    <rect x="0" y="0" width="432" height="3.2" fill="#00d2ff"/>
+
+    <!-- Animated visual stage -->
+    <g clip-path="url(#cgw-dark-scene)">
+      <rect x="14" y="14" width="404" height="98" rx="10" fill="#0c1420"/>
+      <rect x="14" y="14" width="404" height="98" rx="10" fill="url(#cgw-dark-glow)"/>
+      
+      <!-- Mini stylized Go Gopher mascot -->
+      <g transform="translate(66, 68)">
+        <circle cx="-18" cy="-22" r="7" fill="#00d2ff"/>
+        <circle cx="18" cy="-22" r="7" fill="#00d2ff"/>
+        <rect x="-22" y="-22" width="44" height="48" rx="20" fill="#00d2ff" stroke="#ffffff" stroke-opacity="0.35" stroke-width="1"/>
+        <g transform="translate(-8, -6)"><g class="gw-e"><circle cx="0" cy="0" r="6.5" fill="#ffffff"/><circle cx="1.5" cy="0" r="2.8" fill="#0f172a"/></g></g>
+        <g transform="translate(8, -6)"><g class="gw-e"><circle cx="0" cy="0" r="6.5" fill="#ffffff"/><circle cx="1.5" cy="0" r="2.8" fill="#0f172a"/></g></g>
+        <ellipse cx="0" cy="7" rx="8" ry="5" fill="#e2f8ff"/>
+        <ellipse cx="0" cy="4.5" rx="3.2" ry="2.2" fill="#0f172a"/>
+        <rect x="-3" y="9" width="6" height="5" rx="1" fill="#ffffff"/>
+      </g>
+
+      <!-- WhatsApp green bubble with glowing double check -->
+      <rect x="98" y="29" width="66" height="28" rx="7" fill="#21f08a" fill-opacity="0.2" stroke="#21f08a" stroke-width="1"/>
+      <text x="106" y="45" class="mono" font-size="8.2" font-weight="700" fill="#f1f5f9">msg.in</text>
+      <text x="157" y="49" text-anchor="end" class="mono gw-k" font-size="8.5" font-weight="800" fill="#21f08a">✓✓</text>
+
+      <!-- Energy wire through rotating HMAC shield -->
+      <line x1="94" y1="68" x2="268" y2="68" stroke="#00d2ff" stroke-opacity="0.28" stroke-width="3"/>
+      <line x1="94" y1="68" x2="268" y2="68" stroke="#00d2ff" stroke-width="2" stroke-dasharray="14 54" class="gw-p"/>
+      <g transform="translate(198, 68)">
+        <circle class="gw-s" cx="0" cy="0" r="22" fill="none" stroke="#ffc857" stroke-opacity="0.65" stroke-width="1.3" stroke-dasharray="6 5"/>
+        <path d="M 0 -13 L 11 -8 L 11 2 C 11 9, 6 13, 0 16 C -6 13, -11 9, -11 2 L -11 -8 Z" fill="#152031" stroke="#21f08a" stroke-width="1.4"/>
+        <text x="0" y="3.5" text-anchor="middle" class="mono" font-size="6.4" font-weight="700" fill="#21f08a">HMAC</text>
+      </g>
+
+      <!-- 22 MCP Tools grid -->
+      <rect x="270" y="22" width="136" height="82" rx="8" fill="#152031" stroke="#24364d" stroke-width="0.9"/>
+      <text x="280" y="35" class="mono" font-size="8.1" font-weight="700" fill="#00d2ff">22 MCP TOOLS</text>
+      <text x="396" y="35" text-anchor="end" class="mono" font-size="7.5" fill="#758ea6">STATELESS</text>
+      <rect x="280" y="42" width="14" height="9" rx="2.5" fill="#00d2ff" class="gw-c" style="animation-delay:0.00s;"/><rect x="299" y="42" width="14" height="9" rx="2.5" fill="#21f08a" class="gw-c" style="animation-delay:0.11s;"/><rect x="318" y="42" width="14" height="9" rx="2.5" fill="#3aa0ff" class="gw-c" style="animation-delay:0.22s;"/><rect x="337" y="42" width="14" height="9" rx="2.5" fill="#ffc857" class="gw-c" style="animation-delay:0.33s;"/><rect x="356" y="42" width="14" height="9" rx="2.5" fill="#00d2ff" class="gw-c" style="animation-delay:0.44s;"/><rect x="375" y="42" width="14" height="9" rx="2.5" fill="#21f08a" class="gw-c" style="animation-delay:0.55s;"/><rect x="280" y="56" width="14" height="9" rx="2.5" fill="#3aa0ff" class="gw-c" style="animation-delay:0.66s;"/><rect x="299" y="56" width="14" height="9" rx="2.5" fill="#ffc857" class="gw-c" style="animation-delay:0.77s;"/><rect x="318" y="56" width="14" height="9" rx="2.5" fill="#00d2ff" class="gw-c" style="animation-delay:0.88s;"/><rect x="337" y="56" width="14" height="9" rx="2.5" fill="#21f08a" class="gw-c" style="animation-delay:0.99s;"/><rect x="356" y="56" width="14" height="9" rx="2.5" fill="#3aa0ff" class="gw-c" style="animation-delay:1.10s;"/><rect x="375" y="56" width="14" height="9" rx="2.5" fill="#ffc857" class="gw-c" style="animation-delay:1.21s;"/><rect x="280" y="70" width="14" height="9" rx="2.5" fill="#00d2ff" class="gw-c" style="animation-delay:1.32s;"/><rect x="299" y="70" width="14" height="9" rx="2.5" fill="#21f08a" class="gw-c" style="animation-delay:1.43s;"/><rect x="318" y="70" width="14" height="9" rx="2.5" fill="#3aa0ff" class="gw-c" style="animation-delay:1.54s;"/><rect x="337" y="70" width="14" height="9" rx="2.5" fill="#ffc857" class="gw-c" style="animation-delay:1.65s;"/><rect x="356" y="70" width="14" height="9" rx="2.5" fill="#00d2ff" class="gw-c" style="animation-delay:1.76s;"/><rect x="375" y="70" width="14" height="9" rx="2.5" fill="#21f08a" class="gw-c" style="animation-delay:1.87s;"/><rect x="280" y="84" width="14" height="9" rx="2.5" fill="#3aa0ff" class="gw-c" style="animation-delay:1.98s;"/><rect x="299" y="84" width="14" height="9" rx="2.5" fill="#ffc857" class="gw-c" style="animation-delay:2.09s;"/><rect x="318" y="84" width="14" height="9" rx="2.5" fill="#00d2ff" class="gw-c" style="animation-delay:2.20s;"/><rect x="337" y="84" width="14" height="9" rx="2.5" fill="#21f08a" class="gw-c" style="animation-delay:2.31s;"/>
+    
+    </g>
+    <rect x="14" y="14" width="404" height="98" rx="10" fill="none" stroke="#00d2ff" stroke-opacity="0.32" stroke-width="1"/>
+
+    <!-- Text / UX metadata -->
+    <text x="16" y="132" class="mono" font-size="9.5" font-weight="700" fill="#00d2ff" letter-spacing="0.5">AUTOR · OPENAPI 3.1</text>
+    <text x="416" y="132" text-anchor="end" class="mono" font-size="9.5" font-weight="600" fill="#758ea6">Abrir ↗</text>
+    <text x="16" y="156" class="sans" font-size="18" font-weight="800" fill="#f1f5f9" letter-spacing="-0.3">gabe-whats</text>
+    <text x="16" y="175" class="sans" font-size="11.6" fill="#a8bdd1">Gateway WhatsApp (whatsmeow), SSE e webhooks HMAC.</text>
+    <text x="16" y="191" class="sans" font-size="11.6" fill="#a8bdd1">Servidor MCP stateless (stdio / Streamable HTTP).</text>
+    <rect x="16" y="200" width="44.0" height="19" rx="9.5" fill="#1a283d" stroke="#24364d" stroke-width="0.9"/><text x="38.0" y="213" text-anchor="middle" class="mono" font-size="9.4" font-weight="600" fill="#a8bdd1">Go</text><rect x="66" y="200" width="60.8" height="19" rx="9.5" fill="#1a283d" stroke="#24364d" stroke-width="0.9"/><text x="96.4" y="213" text-anchor="middle" class="mono" font-size="9.4" font-weight="600" fill="#a8bdd1">Huma v2</text><rect x="132" y="200" width="44.0" height="19" rx="9.5" fill="#1a283d" stroke="#24364d" stroke-width="0.9"/><text x="154.0" y="213" text-anchor="middle" class="mono" font-size="9.4" font-weight="600" fill="#a8bdd1">MCP</text><rect x="182" y="200" width="54.4" height="19" rx="9.5" fill="#1a283d" stroke="#24364d" stroke-width="0.9"/><text x="209.2" y="213" text-anchor="middle" class="mono" font-size="9.4" font-weight="600" fill="#a8bdd1">Docker</text>
+  </g>
+
+  <rect x="0.5" y="0.5" width="431" height="231" rx="14" fill="none" stroke="#24364d" stroke-width="1.1"/>
+</svg>

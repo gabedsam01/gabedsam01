@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="432" height="232" viewBox="0 0 432 232" role="img" aria-label="ResisCore &amp; NotebookLM API — ResisCore: motor de cálculo e ordens fabris (Go + Vue 3).">
+  <title>ResisCore &amp; NotebookLM API</title>
+  <defs>
+    <clipPath id="cpl-light-clip">
+      <rect x="0.5" y="0.5" width="431" height="231" rx="14"/>
+    </clipPath>
+    <clipPath id="cpl-light-scene">
+      <rect x="14" y="14" width="404" height="98" rx="10"/>
+    </clipPath>
+    <radialGradient id="cpl-light-glow" cx="50%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#e11d48" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#eef4fa" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Menlo, Monaco, Consolas, monospace; }
+      
+      @keyframes pl-cw-light { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+      @keyframes pl-ccw-light { from { transform: rotate(360deg); } to { transform: rotate(0deg); } }
+      @keyframes pl-pulse-light { 0%, 100% { opacity: 0.45; } 50% { opacity: 1; } }
+      @keyframes pl-pkt-light { from { stroke-dashoffset: 38; } to { stroke-dashoffset: 0; } }
+      .pl-cw { animation: pl-cw-light 9s linear infinite; }
+      .pl-ccw { animation: pl-ccw-light 6.5s linear infinite; }
+      .pl-p { animation: pl-pulse-light 2.2s ease-in-out infinite; }
+      .pl-k { animation: pl-pkt-light 1.5s linear infinite; }
+    
+      @media (prefers-reduced-motion: reduce) {
+        * { animation: none !important; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#cpl-light-clip)">
+    <rect x="0.5" y="0.5" width="431" height="231" rx="14" fill="#ffffff"/>
+    <rect x="0" y="0" width="432" height="3.2" fill="#e11d48"/>
+
+    <!-- Animated visual stage -->
+    <g clip-path="url(#cpl-light-scene)">
+      <rect x="14" y="14" width="404" height="98" rx="10" fill="#eef4fa"/>
+      <rect x="14" y="14" width="404" height="98" rx="10" fill="url(#cpl-light-glow)"/>
+      
+      <!-- Left: ResisCore interlocking industrial gears -->
+      <rect x="24" y="22" width="184" height="82" rx="8" fill="#f1f5f9" stroke="#d3dfeb" stroke-width="0.9"/>
+      <text x="34" y="36" class="mono" font-size="8" font-weight="700" fill="#d97706">RESISCORE · GO + VUE 3</text>
+      <g transform="translate(82, 72)">
+        <g class="pl-cw">
+          <path d="M 25.00,0.00 L 18.07,5.87 L 20.23,14.69 L 11.17,15.37 L 7.73,23.78 L 0.00,19.00 L -7.73,23.78 L -11.17,15.37 L -20.23,14.69 L -18.07,5.87 L -25.00,0.00 L -18.07,-5.87 L -20.23,-14.69 L -11.17,-15.37 L -7.73,-23.78 L -0.00,-19.00 L 7.73,-23.78 L 11.17,-15.37 L 20.23,-14.69 L 18.07,-5.87 Z" fill="#d97706" fill-opacity="0.28" stroke="#d97706" stroke-width="1.4"/>
+          <circle cx="0" cy="0" r="7" fill="#ffffff" stroke="#d97706" stroke-width="1.3"/>
+        </g>
+      </g>
+      <g transform="translate(122, 62)">
+        <g class="pl-ccw">
+          <path d="M 16.00,0.00 L 10.81,5.21 L 9.98,12.51 L 2.67,11.70 L -3.56,15.60 L -7.48,9.38 L -14.42,6.94 L -12.00,0.00 L -14.42,-6.94 L -7.48,-9.38 L -3.56,-15.60 L 2.67,-11.70 L 9.98,-12.51 L 10.81,-5.21 Z" fill="#e11d48" fill-opacity="0.28" stroke="#e11d48" stroke-width="1.3"/>
+          <circle cx="0" cy="0" r="4.5" fill="#ffffff" stroke="#e11d48" stroke-width="1.1"/>
+        </g>
+      </g>
+      <!-- Mini output order bar -->
+      <rect x="148" y="52" width="50" height="40" rx="5" fill="#ffffff" stroke="#d3dfeb" stroke-width="0.9"/>
+      <rect x="155" y="60" width="36" height="4" rx="2" fill="#d97706"/>
+      <rect x="155" y="70" width="26" height="3.5" rx="1.5" fill="#475569"/>
+      <rect x="155" y="79" width="32" height="3.5" rx="1.5" fill="#059669"/>
+
+      <!-- Right: NotebookLM API isolated sessions -->
+      <rect x="224" y="22" width="184" height="82" rx="8" fill="#f1f5f9" stroke="#d3dfeb" stroke-width="0.9"/>
+      <text x="234" y="36" class="mono" font-size="8" font-weight="700" fill="#e11d48">NOTEBOOKLM API</text>
+      <rect x="336" y="26" width="64" height="14" rx="7" fill="#e11d48" fill-opacity="0.2" class="pl-p"/>
+      <text x="368" y="35.5" text-anchor="middle" class="mono" font-size="6.4" font-weight="700" fill="#e11d48">DEFAULT-DENY</text>
+
+      <rect x="234" y="48" width="46" height="44" rx="6" fill="#ffffff" stroke="#2563eb" stroke-width="1.1"/>
+      <text x="257" y="66" text-anchor="middle" class="mono" font-size="7" font-weight="700" fill="#2563eb">ACCT 1</text>
+      <text x="257" y="80" text-anchor="middle" class="mono" font-size="6.4" fill="#64748b">isolated</text>
+
+      <rect x="293" y="48" width="46" height="44" rx="6" fill="#ffffff" stroke="#059669" stroke-width="1.1"/>
+      <text x="316" y="66" text-anchor="middle" class="mono" font-size="7" font-weight="700" fill="#059669">ACCT 2</text>
+      <text x="316" y="80" text-anchor="middle" class="mono" font-size="6.4" fill="#64748b">isolated</text>
+
+      <rect x="352" y="48" width="46" height="44" rx="6" fill="#ffffff" stroke="#7c3aed" stroke-width="1.1"/>
+      <text x="375" y="66" text-anchor="middle" class="mono" font-size="7" font-weight="700" fill="#7c3aed">ACCT 3</text>
+      <text x="375" y="80" text-anchor="middle" class="mono" font-size="6.4" fill="#64748b">isolated</text>
+
+      <line x1="257" y1="42" x2="257" y2="48" stroke="#2563eb" stroke-width="2" stroke-dasharray="6 12" class="pl-k"/>
+      <line x1="316" y1="42" x2="316" y2="48" stroke="#059669" stroke-width="2" stroke-dasharray="6 12" class="pl-k" style="animation-delay:0.4s;"/>
+      <line x1="375" y1="42" x2="375" y2="48" stroke="#7c3aed" stroke-width="2" stroke-dasharray="6 12" class="pl-k" style="animation-delay:0.8s;"/>
+    
+    </g>
+    <rect x="14" y="14" width="404" height="98" rx="10" fill="none" stroke="#e11d48" stroke-opacity="0.32" stroke-width="1"/>
+
+    <!-- Text / UX metadata -->
+    <text x="16" y="132" class="mono" font-size="9.5" font-weight="700" fill="#e11d48" letter-spacing="0.5">EM DEV &amp; PRIVADO · CASE NO SITE</text>
+    <text x="416" y="132" text-anchor="end" class="mono" font-size="9.5" font-weight="600" fill="#64748b">Abrir ↗</text>
+    <text x="16" y="156" class="sans" font-size="18" font-weight="800" fill="#0f172a" letter-spacing="-0.3">ResisCore &amp; NotebookLM API</text>
+    <text x="16" y="175" class="sans" font-size="11.6" fill="#475569">ResisCore: motor de cálculo e ordens fabris (Go + Vue 3).</text>
+    <text x="16" y="191" class="sans" font-size="11.6" fill="#475569">NotebookLM API: jobs assíncronos e isolamento por conta.</text>
+    <rect x="16" y="200" width="44.0" height="19" rx="9.5" fill="#e6eef6" stroke="#d3dfeb" stroke-width="0.9"/><text x="38.0" y="213" text-anchor="middle" class="mono" font-size="9.4" font-weight="600" fill="#475569">Go</text><rect x="66" y="200" width="48.0" height="19" rx="9.5" fill="#e6eef6" stroke="#d3dfeb" stroke-width="0.9"/><text x="90.0" y="213" text-anchor="middle" class="mono" font-size="9.4" font-weight="600" fill="#475569">Vue 3</text><rect x="120" y="200" width="60.8" height="19" rx="9.5" fill="#e6eef6" stroke="#d3dfeb" stroke-width="0.9"/><text x="150.4" y="213" text-anchor="middle" class="mono" font-size="9.4" font-weight="600" fill="#475569">FastAPI</text><rect x="186" y="200" width="80.0" height="19" rx="9.5" fill="#e6eef6" stroke="#d3dfeb" stroke-width="0.9"/><text x="226.0" y="213" text-anchor="middle" class="mono" font-size="9.4" font-weight="600" fill="#475569">PostgreSQL</text>
+  </g>
+
+  <rect x="0.5" y="0.5" width="431" height="231" rx="14" fill="none" stroke="#d3dfeb" stroke-width="1.1"/>
+</svg>

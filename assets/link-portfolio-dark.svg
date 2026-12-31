@@ -2,19 +2,16 @@
   <title>Portfólio sampaiodev.com.br</title>
   <defs>
     <style>
-      @keyframes lp-pulse-dark {
-        0%, 100% { opacity: 1; }
-        50% { opacity: 0.45; }
-      }
+      @keyframes lp-pulse-dark { 0%, 100% { opacity: 1; } 50% { opacity: 0.45; } }
       .lp-dot { animation: lp-pulse-dark 2.4s ease-in-out infinite; }
       @media (prefers-reduced-motion: reduce) { .lp-dot { animation: none; } }
     </style>
   </defs>
-  <rect x="0.5" y="0.5" width="217" height="37" rx="9" fill="#111923" stroke="#21f08a" stroke-opacity="0.6" stroke-width="1.1"/>
+  <rect x="0.5" y="0.5" width="217" height="37" rx="9" fill="#152031" stroke="#21f08a" stroke-opacity="0.65" stroke-width="1.2"/>
   <g transform="translate(15, 11)" fill="none" stroke="#21f08a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="lp-dot">
     <circle cx="8" cy="8" r="6.5"/>
     <path d="M1.8 8h12.4M8 1.5c1.8 1.9 2.7 4.1 2.7 6.5S9.8 12.6 8 14.5C6.2 12.6 5.3 10.4 5.3 8S6.2 3.4 8 1.5z"/>
   </g>
-  <text x="40" y="23" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600" fill="#eaf1f8">sampaiodev.com.br</text>
+  <text x="40" y="23" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700" fill="#f1f5f9">sampaiodev.com.br</text>
   <text x="202" y="23" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#21f08a">↗</text>
 </svg>
