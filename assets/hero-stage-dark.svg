@@ -173,7 +173,7 @@
 
     <circle cx="52" cy="219" r="3" fill="#21f08a" class="led-dot" style="animation-delay:0.45s;"/>
     <text x="63" y="222.5" class="mono" font-size="11" font-weight="700" fill="#f1f5f9">vale-dos-ecos</text>
-    <text x="167" y="222.5" class="mono" font-size="10.5" fill="#a8bdd1">62 contribs · mmo 2d · webgl · audio</text>
+    <text x="167" y="222.5" class="mono" font-size="10.5" fill="#a8bdd1">91 contribs · mmo 2d · webgl · audio</text>
 
     <circle cx="52" cy="241" r="3" fill="#00d2ff" class="led-dot" style="animation-delay:0.9s;"/>
     <text x="63" y="244.5" class="mono" font-size="11" font-weight="700" fill="#f1f5f9">gabe-whats</text>

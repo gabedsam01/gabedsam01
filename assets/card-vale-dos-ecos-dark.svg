@@ -114,7 +114,7 @@
     <rect x="14" y="14" width="404" height="98" rx="10" fill="none" stroke="#21f08a" stroke-opacity="0.32" stroke-width="1"/>
 
     <!-- Text / UX metadata -->
-    <text x="16" y="132" class="mono" font-size="9.5" font-weight="700" fill="#21f08a" letter-spacing="0.5">CONTRIBUIDOR · 43c / 19 PRs</text>
+    <text x="16" y="132" class="mono" font-size="9.5" font-weight="700" fill="#21f08a" letter-spacing="0.5">CONTRIBUIDOR · 68c / 23 PRs</text>
     <text x="416" y="132" text-anchor="end" class="mono" font-size="9.5" font-weight="600" fill="#758ea6">Abrir ↗</text>
     <text x="16" y="156" class="sans" font-size="18" font-weight="800" fill="#f1f5f9" letter-spacing="-0.3">vale-dos-ecos</text>
     <text x="16" y="175" class="sans" font-size="11.6" fill="#a8bdd1">MMO-RPG 2D onde humanos e agentes MCP jogam juntos.</text>
